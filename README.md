@@ -1,19 +1,9 @@
-# 🎈 Blank app template
+🚀 Sky Tracker - ISS & Aircraft Real-time Monitor
+실시간으로 국제우주정거장(ISS)과 전 세계 항공기를 추적하는 Streamlit 웹앱입니다.
+✨ 주요 기능
 
-A simple Streamlit app template for you to modify!
-
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
-
-### How to run it on your own machine
-
-1. Install the requirements
-
-   ```
-   $ pip install -r requirements.txt
-   ```
-
-2. Run the app
-
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+🚀 ISS 실시간 위치 추적: 국제우주정거장의 현재 위치와 승무원 정보
+✈️ 전 세계 항공기 실시간 추적: OpenSky Network API를 통한 실시간 항공기 위치
+🗺️ 인터랙티브 지도: 다크모드 지도에서 ISS와 항공기를 한눈에 확인
+📊 실시간 통계: 국가별 항공기 분포, 고도별 분포 등
+🔄 자동 새로고침: 설정 가능한 간격으로 자동 업데이트
